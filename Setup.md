@@ -1,5 +1,4 @@
 # System Setup
-
 Setting up for an induction ceremony is quick and easy.
 
 
@@ -30,4 +29,4 @@ Plug the provided 12V DC wall adapter into a suitable outlet. Insert the DC plug
 
 ## Next
 
-That's it! Proceed to the Ceremony page for details on how to use the system.
+That's it! If you read this as part of the Quick Start guide, proceed to the [Ceremony](https://github.com/ehaag/TBP_Lighting/wiki/Ceremony) page for details on how to use the system. Otherwise, return [Home](https://github.com/ehaag/TBP_Lighting/wiki/Home).
