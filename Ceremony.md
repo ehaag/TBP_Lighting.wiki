@@ -50,21 +50,33 @@ It is now Alpha's turn to speak. Turn the switch clockwise to "Position 3". Beta
 Hopefully you get the gist by this point. The rest of this step shows all of the remaining positions in order, but descriptions are omitted.
 
 "Position 4"
+
 [[https://github.com/ehaag/TBP_Lighting/blob/main/img/Seq_Posn4.jpg | width=500px]]
 
+
 "Position 5"
+
 [[https://github.com/ehaag/TBP_Lighting/blob/main/img/Seq_Posn13579.jpg | width=500px]]
+
+
 
 "Position 6"
+
 [[https://github.com/ehaag/TBP_Lighting/blob/main/img/Seq_Posn6.jpg | width=500px]]
 
+
 "Position 7"
+
 [[https://github.com/ehaag/TBP_Lighting/blob/main/img/Seq_Posn13579.jpg | width=500px]]
 
+
 "Position 8"
+
 [[https://github.com/ehaag/TBP_Lighting/blob/main/img/Seq_Posn8.jpg | width=500px]]
 
+
 "Position 9"
+
 [[https://github.com/ehaag/TBP_Lighting/blob/main/img/Seq_Posn13579.jpg | width=500px]]
 
 
