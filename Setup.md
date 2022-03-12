@@ -3,6 +3,13 @@ Setting up for an induction ceremony is quick and easy.
 
 
 
+## WARNING
+I really wish this didn't need to be said, but I know that it needs to be said. The control unit uses 1/4" audio-style phono plugs to provide power to the lamps. **DO NOT** plug anything else into those jacks! Seriously! It will mercilessly destroy those $200 headphones that you love so much. And while we're at it, don't plug the lamps into your guitar, either. Use ya' head.
+
+[[https://github.com/ehaag/TBP_Lighting/blob/main/img/Lamp_Plug.jpg | width=500px]]
+
+
+
 ## Procedure
 
 ### 1. Knob
