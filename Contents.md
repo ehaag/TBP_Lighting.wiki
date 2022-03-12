@@ -18,7 +18,7 @@ These were originally configured to use 120 V AC straight out of the wall, and t
 ## Box o' Parts
 The white cardboard box holds all of the other miscellany.
 
-[[https://github.com/ehaag/TBP_Lighting/blob/main/img/ACC_PartsBags.jpg | width=500px]]
+[[https://github.com/ehaag/TBP_Lighting/blob/main/img/Acc_PartsBags.jpg | width=500px]]
 
 ### "TBP SPARE BULBS" bag
 This originally contained 5 spare LED bulbs; one for each lamp. If there are none left, check the bill of materials provided in the pcb directory of this repo.
