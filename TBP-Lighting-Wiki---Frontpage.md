@@ -1,1 +1,0 @@
-Documentation for the Tau Beta Pi ceremony lighting system.
