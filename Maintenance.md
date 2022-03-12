@@ -7,13 +7,16 @@ I'm really not sure what sort of abuse this project will endure over the years t
 
 LEDs last forever, so hopefully this won't be too frequent of an occurrence.
 
-### 1. Find a spare LED bulb from the white box of stuff. If this makes no sense to you, read the [Contents](https://github.com/ehaag/TBP_Lighting/wiki/Contents) page.
+### 1. Find
+Find a spare LED bulb from the white box of stuff. If this makes no sense to you, read the [Contents](https://github.com/ehaag/TBP_Lighting/wiki/Contents) page.
 
-### 2. It's easiest to keep the lamp shade on, and just to remove the bulb. When you do this, note the orientation of the bulb's wedge base to make your life easier when it's time to insert the new one. For clarity, the bulb is the yellow bit that's visible near the top of this image:
+### 2. Remove
+It's easiest to keep the lamp shade on, and just to remove the bulb. When you do this, note the orientation of the bulb's wedge base to make your life easier when it's time to insert the new one. For clarity, the bulb is the yellow bit that's visible near the top of this image:
 
 [[https://github.com/ehaag/TBP_Lighting/blob/main/img/Lamp_Side.jpg | width=500px]]
 
-### 3. If you can't get the new LED back in, you're going to have to remove the lamp shade. The shade itself is held in place by a T15 Torx screw and 1/4" nut. It's usually easier to prevent the nut from spinning using your index finger, and rotating the shade counterclockwise to loosen the screw. From that point just unthread the nut by hand.
+### 3. Replace
+If you can't get the new LED back in, you're going to have to remove the lamp shade. The shade itself is held in place by a T15 Torx screw and 1/4" nut. It's usually easier to prevent the nut from spinning using your index finger, and rotating the shade counterclockwise to loosen the screw. From that point just unthread the nut by hand.
 
 
 
