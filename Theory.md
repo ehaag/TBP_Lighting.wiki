@@ -39,4 +39,6 @@ In the event that a wall adapter with an output above 14.3V is used, the voltage
 
 ## More?
 
+There's an LTspice simulation of the protection board provided in the [pcb/LTSpice](https://github.com/ehaag/TBP_Lighting/tree/main/pcb/LTSpice) directory. I'm not going to explain how to use it, as there is plenty of content about that on the internet already.
+
 That's all I have for you at this point. Any curious readers with further questions are welcome to contact me at the email address left on the inside cover of the control unit.
