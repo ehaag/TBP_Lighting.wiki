@@ -22,3 +22,8 @@ These are the KiCad design files for the protection board. NOTE: These were crea
 * TBP_Protection.kicad_pcb -- PCB layout
 
 * TBP_Protection.kicad_sch -- Schematic
+
+
+
+## LTSpice directory
+The main interesting thing in here is TBP_Protection_Sim.asc, which is an LTspice simulation of the protection board. The other files are just various libraries needed to run the simulation. 
