@@ -1,5 +1,5 @@
 # Protection Board -- Theory of Operation
-As the lone EE in the group at the time of writing, this is the most interesting part of the project in my eyes. The whole point of revamping the lighting system was to make it safer and more user friendly for future users, and the protection board does a lot of the heavy lifting. What follows is a description of the circuit, following the flow of power from left to right as viewed on the [schematic](https://github.com/ehaag/TBP_Lighting/pcb/TBP_Protection_Sch.pdf). Note that any reference designators will be written in "code formatted" text, `like this`.
+As the lone EE in the group at the time of writing, this is the most interesting part of the project in my eyes. The whole point of revamping the lighting system was to make it safer and more user friendly for future users, and the protection board does a lot of the heavy lifting. What follows is a description of the circuit, following the flow of power from left to right as viewed on the [schematic](https://github.com/ehaag/TBP_Lighting/blob/main/pcb/TBP_Protection_Sch.pdf). Note that any reference designators will be written in "code formatted" text, `like this`.
 
 
 
